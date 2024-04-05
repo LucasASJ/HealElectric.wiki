@@ -1,0 +1,10 @@
+    • Compromisso com a Mobilidade Sustentável: Comprometemo-nos a promover ativamente a mobilidade sustentável, incentivando a transição para veículos elétricos como uma solução ecoconsciente para o transporte.
+    • Transparência e Honestidade: Mantemos uma cultura de transparência e honestidade em todas as nossas operações, garantindo que nossos clientes, fornecedores e parceiros confiem em nossas práticas comerciais.
+    • Foco na Qualidade: Priorizamos a qualidade em todas as nossas interações e serviços, garantindo que os produtos e soluções que oferecemos atendam aos mais altos padrões de desempenho e durabilidade.
+    • Respeito pelo Meio Ambiente: Demonstramos um profundo respeito pelo meio ambiente, adotando práticas ecológicas em nossas operações e promovendo a conservação dos recursos naturais.
+    • Empoderamento da Comunidade: Capacitamos a comunidade de proprietários de veículos elétricos, fornecendo-lhes recursos e suporte para tomar decisões informadas sobre manutenção e reparo de seus veículos.
+    • Inovação Contínua: Estamos comprometidos com a inovação contínua, buscando constantemente maneiras de melhorar nossos serviços e soluções para atender às necessidades em evolução da indústria de veículos elétricos.
+    • Foco no Cliente: Colocamos as necessidades e expectativas dos nossos clientes no centro de todas as nossas atividades, garantindo que suas experiências conosco sejam sempre excepcionais.
+    • Cultura de Colaboração: Cultivamos uma cultura de colaboração e trabalho em equipe, reconhecendo que juntos podemos alcançar mais e impulsionar o avanço da mobilidade elétrica.
+    • Responsabilidade Social Corporativa: Assumimos a responsabilidade social corporativa, contribuindo positivamente para as comunidades em que operamos e buscando causar um impacto positivo na sociedade em geral.
+    • Liderança e Inspiração: Buscamos ser líderes e fontes de inspiração na indústria de veículos elétricos, incentivando outros a seguirem nosso exemplo e adotarem práticas sustentáveis de mobilidade.
