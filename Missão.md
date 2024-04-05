@@ -1,0 +1,3 @@
+Facilitar a transição para a mobilidade elétrica, conectando proprietários de veículos elétricos com as peças e serviços necessários para garantir um desempenho sustentável e confiável.
+
+Nossa missão na HealEletric é ser líderes na intermediação de peças para carros elétricos, simplificando o processo de manutenção e reparo, garantindo assim a eficiência e a durabilidade dos veículos elétricos em todo o mundo. Estamos comprometidos em fornecer um serviço excepcional, conectando nossos clientes com as peças certas, no momento certo e com a máxima conveniência. Ao fazê-lo, estamos impulsionando a adoção de veículos elétricos, contribuindo para um futuro mais sustentável e ecológico.
